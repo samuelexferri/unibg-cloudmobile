@@ -2,3 +2,18 @@
 .idea
 __pycache__
 .DS_Store
+# Base (template)
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+.env
+.env.*
+!.env.example
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.log

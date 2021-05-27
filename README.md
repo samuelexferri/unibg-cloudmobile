@@ -6,7 +6,7 @@
 
 Cloud and Mobile Technologies project
 
-![alt text](https://img.shields.io/badge/Language-Italian-infomrmational?style=for-the-badge)
+![alt text](https://img.shields.io/badge/Language-Italian-informational?style=for-the-badge)
 
 ## Authors
 
